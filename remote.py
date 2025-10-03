@@ -14,7 +14,7 @@ class RemoteIntern(Intern, RemoteWorker):
     def __init__(self, emp_id, first_name, last_name, hire_date, profession, salary, department, internship_months, country, timezone, communication):
         Intern.__init__(self, emp_id, first_name, last_name, hire_date, profession, salary, department, internship_months)
         RemoteWorker.__init__(self, country, timezone, communication)
-        self._hours_worked = 0  # приватна властивість
+        self._hours_worked = 0
 
     def daily_schedule(self, start_hour, end_hour):
         return f"Schedule: {start_hour}:00 - {end_hour}:00 ({self.timezone})"
