@@ -50,7 +50,7 @@ class Employee:
 class Manager(Employee):
     def __init__(self, emp_id, first_name, last_name, hire_date, profession, salary, department):
         super().__init__(emp_id, first_name, last_name, hire_date, profession, salary, department)
-        self._team = []  # список співробітників, якими керує менеджер
+        self._team = []
 
     def add_employee_to_team(self, employee):
         if isinstance(employee, Employee):
